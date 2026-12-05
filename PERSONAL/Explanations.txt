@@ -1,0 +1,24 @@
+home.blade.php — the webpage template: HTML with Laravel’s Blade features.
+app.css — the site’s visual styling.
+
+app.js and the tahsini-*.js files — the site’s interactive features and 3D products.
+
+routes/web.php — tells Laravel which pages or URLs the site provides.
+
+composer.json — lists the PHP packages the project needs.
+
+.env — stores local settings; don’t share it, since it may contain private information.
+
+The collection of folders and files is called the "project’s structure" or "codebase". 
+Their names and extensions—like .php, .css, and .js—help indicate what each file is for.
+
+Include both composer.json and composer.lock. On the other computer, 
+composer install uses the lock file to install the same package versions you have, rather than just picking the newest ones.
+
+
+
+
+
+
+
+mr sasani final projecTTT.
